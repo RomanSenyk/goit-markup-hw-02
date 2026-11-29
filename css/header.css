@@ -1,32 +1,17 @@
-.header-logo {
-  color: #2e2f42;
+header {
+  background-color: #ffffff;
 }
 
-.nav-link {
+nav a {
+  color: #2e2f42;
   font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: #2e2f42;
 }
 
-.nav-link:hover,
-.nav-link:focus {
-  color: #404bbf;
-}
-
-.header-contacts {
-  font-style: normal;
-}
-
-.contacts-link {
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
+address a {
   color: #434455;
 }
 
-.contacts-link:hover,
-.contacts-link:focus {
+address a:hover,
+address a:focus {
   color: #404bbf;
 }

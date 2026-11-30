@@ -30,12 +30,9 @@ button {
   cursor: pointer;
 }
 
-a:hover,
-a:focus {
+.nav-link:hover,
+.nav-link:focus,
+.contact-link:hover,
+.contact-link:focus {
   color: #404bbf;
-}
-
-button:hover,
-button:focus {
-  background-color: #404bbf;
 }

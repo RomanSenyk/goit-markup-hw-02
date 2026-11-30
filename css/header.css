@@ -7,13 +7,12 @@
   align-items: center;
 }
 
-.page-nav {
-  display: flex;
-  align-items: center;
-}
-
 .logo {
   margin-right: 76px;
+}
+
+.page-nav {
+  margin-right: auto;
 }
 
 .nav-list {
@@ -24,10 +23,15 @@
 .nav-link {
   display: block;
   padding: 24px 0;
+
+  color: #2e2f42;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
 }
 
 .contacts {
-  margin-left: auto;
+  font-style: normal;
 }
 
 .contacts-list {
@@ -38,4 +42,15 @@
 .contact-link {
   display: block;
   padding: 24px 0;
+
+  color: #434455;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.contact-link:hover,
+.contact-link:focus {
+  color: #404bbf;
 }

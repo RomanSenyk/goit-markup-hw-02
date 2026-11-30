@@ -1,4 +1,5 @@
 .portfolio-title {
+  margin-bottom: 72px;
   color: #2e2f42;
   font-size: 36px;
   font-weight: 700;
@@ -8,7 +9,25 @@
   text-transform: capitalize;
 }
 
+.portfolio-list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 48px;
+}
+
+.portfolio-item {
+  width: calc((100% - 48px) / 3);
+}
+
+.portfolio-content {
+  padding: 32px 16px;
+  border: 1px solid #e7e9fc;
+  border-top: none;
+}
+
 .portfolio-subtitle {
+  margin-bottom: 8px;
   color: #2e2f42;
   font-size: 20px;
   font-weight: 500;
@@ -18,7 +37,6 @@
 
 .portfolio-text {
   color: #434455;
-  font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
 }

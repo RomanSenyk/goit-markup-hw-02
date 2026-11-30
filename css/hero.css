@@ -1,8 +1,11 @@
 .hero {
   background-color: #2e2f42;
+  padding: 188px 0;
 }
 
 .hero-title {
+  max-width: 496px;
+  margin: 0 auto 48px;
   color: #ffffff;
   font-size: 56px;
   font-weight: 700;
@@ -12,6 +15,11 @@
 }
 
 .hero-button {
+  display: block;
+  min-width: 169px;
+  height: 56px;
+  margin: 0 auto;
+  border: none;
   background-color: #4d5ae5;
   color: #ffffff;
   font-family: inherit;

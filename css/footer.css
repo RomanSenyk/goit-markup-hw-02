@@ -9,3 +9,7 @@ footer p {
 footer .logo {
   color: #f4f4fd;
 }
+
+footer .logo span {
+  color: #4d5ae5;
+}

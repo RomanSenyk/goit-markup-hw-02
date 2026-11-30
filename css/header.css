@@ -1,17 +1,30 @@
-header {
+.page-header {
   background-color: #ffffff;
 }
 
-nav a {
+.nav-link {
   color: #2e2f42;
   font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
 }
 
-address a {
+.nav-link:hover,
+.nav-link:focus {
+  color: #404bbf;
+}
+
+.contacts {
+  font-style: normal;
+}
+
+.contact-link {
   color: #434455;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
 }
 
-address a:hover,
-address a:focus {
+.contact-link:hover,
+.contact-link:focus {
   color: #404bbf;
 }
